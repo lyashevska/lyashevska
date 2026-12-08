@@ -3,7 +3,7 @@
 I’m currently working as a research software engineer.
 I love science 👩‍🔬, software, sports 🥋🏄‍♀️, and languages. 
 
-If you want to see my publications have a look [here](https://github.com/lyashevska/mypapers)
+If you want to see my scientific publications have a look [here](https://github.com/lyashevska/mypapers)
 
 <!--
 - 🌱 I’m currently learning javascript, 
